@@ -50,14 +50,6 @@ GOOGLE_API_KEY=your_key_here   # for Gemini
 - Requirements trimmed to active code paths; legacy `src/` and duplicate docs removed.
 - Keep secrets out of git (`.env` is ignored). Uploaded files and generated PDFs are git-ignored.
 
-## 📊 Screenshots
-
-### Question Generation
-![Generate exams with custom parameters and Bloom/difficulty distributions]
-
-### Quality Analytics
-![View quality metrics, difficulty distributions, and Bloom taxonomy coverage]
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes:
