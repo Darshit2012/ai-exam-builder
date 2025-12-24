@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2025-12-24",
+    "description": "Question bank for AI-Driven Adaptive Examination System"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "question": "Define artificial intelligence and explain its key characteristics.",
+      "answer": "Artificial Intelligence (AI) is the simulation of human intelligence in machines programmed to think and learn. Key characteristics include: 1) Learning ability - acquiring information and rules, 2) Reasoning - using rules to reach conclusions, 3) Self-correction - learning from mistakes, 4) Perception - interpreting sensory data.",
+      "marks": 3,
+      "difficulty": "Easy",
+      "bloom_level": "Remember",
+      "topic": "AI Fundamentals",
+      "quality_score": 0.85
+    },
+    {
+      "id": "Q002",
+      "question": "Compare and contrast supervised learning and unsupervised learning approaches in machine learning.",
+      "answer": "Supervised Learning uses labeled training data where the algorithm learns from input-output pairs. It's used for classification and regression tasks. Unsupervised Learning works with unlabeled data, discovering hidden patterns independently. It's used for clustering and dimensionality reduction. Key difference: Supervised requires labeled data and has clear targets, while unsupervised explores data structure without predetermined outcomes.",
+      "marks": 5,
+      "difficulty": "Medium",
+      "bloom_level": "Analyze",
+      "topic": "Machine Learning",
+      "quality_score": 0.92
+    },
+    {
+      "id": "Q003",
+      "question": "Evaluate the ethical implications of using AI in automated decision-making systems for loan approvals.",
+      "answer": "Ethical implications include: 1) Bias and Fairness - AI may perpetuate historical biases in data, disadvantaging certain demographics. 2) Transparency - 'Black box' models make it difficult to explain rejections. 3) Accountability - Unclear who is responsible for wrong decisions. 4) Privacy - Extensive personal data collection raises concerns. 5) Economic Impact - May disadvantage those without digital footprints. Mitigation requires: diverse training data, explainable AI methods, human oversight, and regular bias audits.",
+      "marks": 10,
+      "difficulty": "Hard",
+      "bloom_level": "Evaluate",
+      "topic": "AI Ethics",
+      "quality_score": 0.95
+    }
+  ],
+  "topics": [
+    "AI Fundamentals",
+    "Machine Learning",
+    "Deep Learning",
+    "Natural Language Processing",
+    "Computer Vision",
+    "AI Ethics",
+    "Neural Networks",
+    "Reinforcement Learning"
+  ],
+  "statistics": {
+    "total_questions": 3,
+    "difficulty_distribution": {
+      "Easy": 1,
+      "Medium": 1,
+      "Hard": 1
+    },
+    "bloom_distribution": {
+      "Remember": 1,
+      "Analyze": 1,
+      "Evaluate": 1
+    }
+  }
+}

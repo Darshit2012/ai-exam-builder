@@ -1,0 +1,25 @@
+# Core
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# LLMs & Embeddings
+google-generativeai>=0.3.0
+sentence-transformers>=2.2.2
+
+# NLP / Topic Modeling
+nltk>=3.8.1
+bertopic>=0.15.0
+scikit-learn>=1.3.0
+
+# Vector Store
+chromadb>=0.4.0
+
+# PDF Handling
+pypdf>=3.16.0
+fpdf2>=2.7.0
+
+# Data & Viz
+plotly>=5.17.0
+pandas>=2.0.0
+numpy>=1.24.0
